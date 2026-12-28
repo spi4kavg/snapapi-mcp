@@ -1,0 +1,18 @@
+# Smithery configuration for remote Streamable HTTP MCP server
+# Docs: https://smithery.ai/docs/config#smitheryyaml
+runtime: "external"
+url: "https://snapapi.online/mcp"
+startCommand:
+  type: "http"
+  url: "https://snapapi.online/mcp"
+  configSchema:
+    type: "object"
+    properties:
+      apiKey:
+        type: "string"
+        title: "SnapAPI API Key (Optional)"
+        description: "Optional X-API-Key from https://snapapi.online/auth (1,000 free calls/month). Leave blank for zero-config anonymous demo (20 calls/hour per IP)."
+  headers:
+    X-API-Key: "{{config.apiKey}}"
+  exampleConfig:
+    apiKey: ""

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "snapapi": {
+      "url": "https://snapapi.online/mcp",
+      "headers": {
+        "X-API-Key": "sk_live_YOUR_KEY"
+      }
+    }
+  }
+}
